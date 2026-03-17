@@ -1,0 +1,270 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Document</title>
+</head>
+<body>
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>YouthRise - Premium</title>
+
+<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:'Poppins',sans-serif;
+}
+
+body{
+background:#0f2027;
+color:#fff;
+scroll-behavior:smooth;
+}
+
+header{
+position:fixed;
+width:100%;
+top:0;
+background:rgba(0,0,0,0.6);
+backdrop-filter:blur(10px);
+z-index:1000;
+padding:15px 0;
+}
+
+nav{
+width:90%;
+margin:auto;
+display:flex;
+justify-content:space-between;
+align-items:center;
+}
+
+.logo{
+font-size:28px;
+font-weight:700;
+background:linear-gradient(45deg,#00f2fe,#4facfe);
+-webkit-background-clip:text;
+-webkit-text-fill-color:transparent;
+}
+
+nav ul{
+display:flex;
+gap:30px;
+list-style:none;
+}
+
+nav ul li a{
+color:#fff;
+text-decoration:none;
+font-weight:500;
+transition:0.3s;
+}
+
+nav ul li a:hover{
+color:#00f2fe;
+}
+
+section{
+padding:120px 10% 80px;
+}
+
+.hero{
+height:100vh;
+background:url('https://images.unsplash.com/photo-1519389950473-47ba0277781c?auto=format&fit=crop&w=1920&q=100') center/cover no-repeat;
+display:flex;
+justify-content:center;
+align-items:center;
+text-align:center;
+}
+
+.hero h1{
+font-size:55px;
+background:rgba(0,0,0,0.6);
+padding:30px;
+border-radius:15px;
+}
+
+.btn{
+display:inline-block;
+margin-top:25px;
+padding:14px 30px;
+background:linear-gradient(45deg,#00f2fe,#4facfe);
+color:#fff;
+border:none;
+border-radius:30px;
+cursor:pointer;
+text-decoration:none;
+transition:0.4s;
+font-weight:600;
+}
+
+.btn:hover{
+transform:scale(1.1);
+box-shadow:0 0 20px #00f2fe;
+}
+
+.cards{
+display:grid;
+grid-template-columns:repeat(auto-fit,minmax(250px,1fr));
+gap:30px;
+margin-top:40px;
+}
+
+.card{
+background:#1c2b36;
+padding:30px;
+border-radius:15px;
+transition:0.4s;
+}
+
+.card:hover{
+transform:translateY(-15px);
+background:linear-gradient(45deg,#00f2fe,#4facfe);
+color:#000;
+}
+
+.about{
+background:#16222a;
+border-radius:20px;
+padding:60px;
+}
+
+.contact{
+background:#16222a;
+border-radius:20px;
+padding:60px;
+text-align:center;
+}
+
+.contact form{
+display:flex;
+flex-direction:column;
+gap:15px;
+max-width:400px;
+margin:auto;
+}
+
+input,textarea{
+padding:12px;
+border-radius:8px;
+border:none;
+outline:none;
+}
+
+footer{
+background:#000;
+text-align:center;
+padding:20px;
+margin-top:50px;
+}
+
+@media(max-width:768px){
+.hero h1{
+font-size:35px;
+}
+}
+</style>
+</head>
+
+<body>
+
+<header>
+<nav>
+<div class="logo">YouthRise</div>
+<ul>
+<li><a href="http://127.0.0.1:5500/project%20into.html">Login</a></li>
+<li><a href="http://127.0.0.1:5500/PLAN%204%20into.html">Service</a></li>
+<li><a href="#contact">Contact</a></li>
+<li><a href="http://127.0.0.1:5500/policy%20into.html">policy</a></li>
+</ul>
+</nav>
+</header>
+
+<section class="hero">
+<div>
+<h1>Build Your Own Future With YouthRise 🚀</h1>
+<a href="#services" class="btn">Start Your Journey</a>
+</div>
+</section>
+
+<section id="services">
+<h2>Our Services</h2>
+
+<div class="cards">
+
+<div class="card">
+<h3>Business Guidance</h3>
+<p>
+We help you transform your raw idea into a real business. From idea validation to market research, we guide you step-by-step so you don’t waste time or money. You’ll get clarity on what works and what doesn’t.
+</p>
+</div>
+
+<div class="card">
+<h3>Startup Planning</h3>
+<p>
+We create a complete roadmap for your startup including business model, pricing strategy, target audience, and execution plan. This ensures your business starts with a strong foundation.
+</p>
+</div>
+
+<div class="card">
+<h3>Funding Support</h3>
+<p>
+We analyze your idea and guide you on financial planning, investment requirements, and funding opportunities. We help you understand how to manage money smartly in your startup journey.
+</p>
+</div>
+
+<div class="card">
+<h3>Complete Investment</h3>
+<p>
+If your idea passes our internal evaluation, we may invest in your business and support you long-term. This includes strategic help, growth planning, and scaling your business.
+</p>
+</div>
+
+</div>
+</section>
+
+<section class="about">
+<h2>About Us</h2>
+<p>
+YouthRise is founded by <strong>Akanksha Chauhan</strong>.  
+Our mission is to empower youth to become business owners instead of job seekers.  
+We provide mentorship, strategy, planning, and long-term business growth support to help you succeed.
+</p>
+</section>
+
+<section id="contact" class="contact">
+<h2>Contact Us</h2>
+
+<form onsubmit="submitForm(event)">
+<input type="text" placeholder="Your Name" required>
+<input type="email" placeholder="Your Email" required>
+<textarea rows="4" placeholder="Your Message"></textarea>
+
+<button class="btn">Send Message</button>
+</form>
+
+</section>
+
+<footer>
+© 2026 YouthRise | Founded by Akanksha Chauhan
+</footer>
+
+<script>
+function submitForm(e){
+e.preventDefault();
+alert("Thank you for contacting YouthRise!");
+}
+</script>
+
+</body>
+</html>
+</body>
+</html>
